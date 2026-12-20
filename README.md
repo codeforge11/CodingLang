@@ -2,6 +2,8 @@
 
 A programming font tailored to my personal preferences.
 
+> **Note:** This project is still under development and is not finished yet.
+
 ## Why I made it
 
 I kept running into the same problem: I liked different things from different fonts — the shape of certain letters in one, the digits or symbols in another. So I decided to combine what I liked into one and create my own font (configured via `private-build-plans.toml`).
